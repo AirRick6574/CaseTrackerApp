@@ -1,0 +1,23 @@
+package org.openjfx;
+
+import javafx.fxml.FXML;
+import javafx.scene.control.Label;
+
+public class FXMLController {
+    
+    @FXML
+    private Label label;
+    
+    @FXML
+    private Label testLabel;
+    
+    public void initialize() {
+        String javaVersion = System.getProperty("java.version");
+        String javafxVersion = System.getProperty("javafx.version");
+        label.setText("Hello, JavaFX " + javafxVersion + "\nRunning on Java " + javaVersion + ".");
+        
+        testLabel.setText("PENIS");
+        //label.setText("PETERS");
+       
+    }    
+}
